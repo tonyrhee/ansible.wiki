@@ -26,6 +26,7 @@ where M, X, Y, Z, A, B, etc. refer to the IP addresses of these machines respect
 :two: cd ~/ $$ git clone git@github.com:tonyrhee/ansible  $$ cd ansible
 
 ### on master, configure yml and ini files to setup access, server ips etc.
+:three:
 1. [ini](https://github.com/tonyrhee/ansible/blob/master/playbooks/inventory.ini)
 2. [yml](https://github.com/tonyrhee/ansible/blob/master/playbooks/roles/git_update/defaults/main.yml)
 3. [실행문](https://github.com/tonyrhee/ansible/blob/master/playbooks/server-update-ansible)
