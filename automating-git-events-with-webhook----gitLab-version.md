@@ -22,6 +22,7 @@ Clone your target repository on the client system (리포 클론 실행)
 
 ❗️ 스크립트 경로와 실제 클론한 경로가 상이한 경우 웹후크는 정상 작동 된것으로 보이지만 업데이트는 발생하지 않습니다.
 
-# Step 3 (웹후크 설정 // 실무에서는 토큰 생성, 패스 지정, 웹후크 설정 모든 한번에 하고 한줄 명령문과 스텝1의 파일과 경로 설명 정도의 안내문을 클라이언트에 발송)
+# Step 3 (웹후크 설정) 
+>실무에서는 토큰 생성, 패스 지정, 웹후크 설정 모든 한번에 하고 한줄 명령문과 스텝1의 파일과 경로 설명 정도의 안내문을 클라이언트에 발송)
 Set up the webhook by following the steps in the image below 
 ![Add Gitlab Webhook](https://user-images.githubusercontent.com/56853822/70198756-14fbeb80-1753-11ea-81e9-0a04bba6a838.png)
